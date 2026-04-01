@@ -1,0 +1,27 @@
+🚀 Thrilled to showcase our final Mini Project for the EC6090 - Robotics and Automation module at the Department of Electrical and Electronic Engineering, University of Jaffna! 🤖🎓
+
+Over the past few weeks, our amazing team designed, built, and programmed an Autonomous Mobile Robot entirely from scratch! We took on the challenge of integrating complex real-world robotics tasks into a single, fully autonomous system.
+
+Our robot is capable of:
+✅ Smooth PID-based Line Following (navigating the challenging track flawlessly!)
+✅ Detecting and Autonomously Avoiding Static Obstacles (Red Cubes) using an Ultrasonic Sensor.
+✅ Precise Color Detection (Green vs. Red) using a multi-sample normalized calibration with an Adafruit RGB Color Sensor.
+✅ Advanced track loss recovery and sharp turn detection without any wireless remote control.
+
+🔧 Hardware & Tech Stack:
+- ESP32 Microcontroller 
+- 5-Channel Analog IR Sensor Array
+- Adafruit TCS34725 Color Sensor
+- HC-SR04 Ultrasonic Distance Sensor
+- Developed in C++ (Arduino IDE)
+
+From handling the mechanical chassis assembly and intricate wiring, to fine-tuning the control logic and PID algorithms, it was an incredible and challenging learning experience. We successfully integrated multiple robotic subsystems—Vision, Distance, Tracking, and Actuation—into a single competitive platform!
+
+I am immensely proud of our team's hard work, problem-solving, and dedication. Check out our group pictures attached to see the brilliant minds behind this bot! 📸 (Make sure to attach 1.jpeg, 2.jpeg, 3.jpeg when posting this!)
+
+All the source code for our project, including the isolated logic for color detection and line following, as well as our final integrated master code, is published open-source.
+
+🔗 Check out our full project codebase and read the documentation on my GitHub! 👇
+[Insert your GitHub Repo Link Here]
+
+#Robotics #Automation #ESP32 #Engineering #UniversityOfJaffna #Cplusplus #ControlSystems #AutonomousSystems #Innovation #StudentProject #Mechatronics #Tech
